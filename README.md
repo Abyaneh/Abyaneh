@@ -19,7 +19,7 @@ My research focuses on the intersection of robotics, artificial intelligence, pe
 
 ## 🚀 Featured Research
 
-**Weather-Aware Hazard Zone Detection and Collision Warning for Mining Trucks**
+**Weather-Aware Hazard Zone Detection and Collision Warning for Open-Pit Mining Trucks Using CARLA**
 
 My undergraduate thesis integrates computer vision, deep learning, Kalman filtering, and adaptive hazard zones to improve vehicle safety under varying weather and speed conditions in CARLA.
 
