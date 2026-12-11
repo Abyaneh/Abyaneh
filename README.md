@@ -47,13 +47,13 @@ Developed a simulation-based collision warning system integrating computer visio
 | Embedded Systems | STM32, ESP32, ESP32-CAM |
 | Development | Git, GitHub, VS Code |
 
-## 🌐 Personal Website
-
-Explore my academic background, research interests, engineering projects, and technical portfolio:
-
-[**abyaneh.github.io/MohammadMaleki**](https://abyaneh.github.io/MohammadMaleki/)
-
 ## 🤝 Research Collaboration
 
 I am interested in research collaborations and graduate research opportunities in robotics, autonomous systems, computer vision, artificial intelligence, and control.
+
+## 🌐 Contact & Links
+
+[![Website](https://img.shields.io/badge/Personal_Website-Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abyaneh.github.io/MohammadMaleki/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-maleki-abyaneh/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammad.malekiabyaneh@gmail.com)
 
