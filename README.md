@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Mohammad Maleki Abyaneh 👋
 
-<!--
-**Abyaneh/Abyaneh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mechatronics Engineer | Robotics, Autonomous Systems & AI**
 
-Here are some ideas to get you started:
+I hold a B.Sc. in Mechanical Engineering (Mechatronics) from K. N. Toosi University of Technology, Iran, with a GPA of **18.03/20**, ranking **6th out of 128 students (Top 5%)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My research interests lie at the intersection of robotics, artificial intelligence, perception, and control, with a particular focus on developing safe and intelligent autonomous systems.
+
+## 🔬 Research Interests
+
+- Robotics & Autonomous Systems
+- Autonomous Driving & ADAS
+- Computer Vision & Deep Learning
+- Machine Learning
+- Sensor Fusion & State Estimation
+- Control Systems & Mechatronics
+- Safety-Critical Intelligent Systems
+
+## 🚀 Selected Projects
+
+### Weather-Aware Collision Warning System for Mining Trucks
+
+Developed a simulation-based collision warning system integrating computer vision, deep learning, adaptive hazard zones, and Kalman filtering under varying weather and speed conditions using CARLA.
+
+[View Repository](https://github.com/Abyaneh/Simulation-of-Weather-Aware-Hazard-Zones-for-Mine-Dump-Trucks-Using-CARLA)
+
+### Other Engineering Projects
+
+- Vision-Based Steering Angle Estimation
+- AI-Powered Agricultural Robot
+- Vehicle Detection, Tracking & Traffic Counting
+- ArUco-Based Hospital Robot
+- Ball-and-Beam Control System
+- Inverted Pendulum Control
+
+[Explore All Projects](https://abyaneh.github.io/MohammadMaleki/projects/index.html)
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, C++, MATLAB |
+| AI & Deep Learning | PyTorch, TensorFlow, Keras |
+| Computer Vision | OpenCV, YOLO, Vision Transformers |
+| Estimation & Control | Kalman Filtering, Sensor Fusion, PID |
+| Simulation | CARLA, MATLAB/Simulink |
+| Embedded Systems | STM32, ESP32, ESP32-CAM |
+| Development | Git, GitHub, VS Code |
+
+## 🌐 Personal Website
+
+Explore my academic background, research interests, engineering projects, and technical portfolio:
+
+[**abyaneh.github.io/MohammadMaleki**](https://abyaneh.github.io/MohammadMaleki/)
+
+## 🤝 Research Collaboration
+
+I am interested in research collaborations and graduate research opportunities in robotics, autonomous systems, computer vision, artificial intelligence, and control.
+
